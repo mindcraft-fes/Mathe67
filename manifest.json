@@ -3,11 +3,14 @@
  "short_name": "Mathe 67",
  "description": "3D-Lernspiel für Mathematik in Klasse 5",
  "lang": "de",
- "start_url": "./",
+ "start_url": "./spiel.html",
  "scope": "./",
  "id": "./",
  "display": "fullscreen",
- "display_override": ["fullscreen", "standalone"],
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
  "orientation": "landscape",
  "background_color": "#58b1ee",
  "theme_color": "#58b1ee",
