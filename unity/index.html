@@ -32,9 +32,9 @@ const neu=()=>{groesse();for(const t of [120,400,1000])setTimeout(groesse,t)};ne
 const fehler=m=>{$('t').innerHTML='Das hat nicht geklappt: '+String(m).slice(0,220).replace(/</g,'&lt;')};
 // Unity ruft JSPI bei Fingertipps falsch auf (SuspendError, Berührungen gehen verloren). Ohne JSPI nimmt Unity seinen eingebauten Ersatzweg
 try{delete WebAssembly.promising;delete WebAssembly.Suspending}catch(e){}
-const s=document.createElement('script');s.src='Build/Web.loader.js?v=12280803';s.onerror=()=>fehler('Datei nicht gefunden');
-s.onload=()=>createUnityInstance(c,{dataUrl:'Build/Web.data.unityweb?v=12280803',frameworkUrl:'Build/Web.framework.js.unityweb?v=12280803',
-codeUrl:'Build/Web.wasm.unityweb?v=12280803',
+const s=document.createElement('script');s.src='Build/Web.loader.js?v=12281106';s.onerror=()=>fehler('Datei nicht gefunden');
+s.onload=()=>createUnityInstance(c,{dataUrl:'Build/Web.data.unityweb?v=12281106',frameworkUrl:'Build/Web.framework.js.unityweb?v=12281106',
+codeUrl:'Build/Web.wasm.unityweb?v=12281106',
 streamingAssetsUrl:'StreamingAssets',companyName:'Mathe67',productName:'Mathe67',productVersion:'0.1.0',
 matchWebGLToCanvasSize:true,devicePixelRatio:mobil?Math.min(devicePixelRatio||1,2):Math.min(devicePixelRatio||1,2),showBanner:(m,a)=>{if(a==='error')fehler(m)}},
 p=>{$('p').style.width=(3+p*97)+'%';if(p>.88)$('t').textContent='Gleich geht es los …'})
